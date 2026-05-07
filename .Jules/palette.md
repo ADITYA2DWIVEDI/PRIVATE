@@ -1,0 +1,3 @@
+## 2024-05-06 - CLI Developer Experience (DX) improvements as UX
+**Learning:** In repositories without Web UI, adding Developer Experience features like progress feedback (echo statements) and shebangs functions as a valid form of UX enhancement. Also, implicitly hiding `.git` folders from zip archives is critical for avoiding security vulnerabilities related to information disclosure.
+**Action:** Always check the repository type; if it's CLI/script-focused, look for DX improvements such as script feedback, argument validation, and standardizing execution headers. Always exclude `.git` when zipping.
